@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper Slider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .swiper {
+        width: 100%;
+        height: 100vh;
+      }
+      .swiper-slide {
+        background-size: cover;
+        background-position: center;
+      }
+      /* Custom Swiper pagination dots to fit premium dark theme style */
+      .swiper-pagination-bullet {
+        background: #64748b !important;
+        opacity: 0.6;
+        width: 10px;
+        height: 10px;
+        transition: all 0.3s ease;
+      }
+      .swiper-pagination-bullet-active {
+        background: #3b82f6 !important;
+        width: 28px;
+        border-radius: 5px;
+        opacity: 1;
+      }
+      .swiper-button-next:after, .swiper-button-prev:after {
+        font-size: 1.2rem !important;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-blue-500/30 selection:text-blue-200">
+    
+    <!-- HEADER -->
+    <!-- Navbar Loaded via script.js -->
+    <div id="navbar"></div>
+
+    <!-- HERO SLIDER -->
+    <section class="relative bg-slate-950 overflow-hidden border-b border-slate-900">
+      <div class="swiper mySwiper w-full min-h-[85vh] md:min-h-[90vh]">
+        <div class="swiper-wrapper">
+          
+          <!-- Slide 1: Full Stack Developer -->
+          <div class="swiper-slide relative bg-cover bg-center bg-no-repeat flex items-center justify-center" 
+               style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072');">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/60 to-slate-950/90 z-10"></div>
+            <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+              <h2 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6">
+                Full Stack <span class="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">Developer</span>
+              </h2>
+              <p class="text-slate-300 text-base md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed font-light">
+                Building high-performance, responsive web applications using JavaScript, React, and the modern MERN stack ecosystem.
+              </p>
+              <div>
+                <button class="group inline-flex items-center gap-2 bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white px-8 py-3.5 rounded-xl font-semibold shadow-lg shadow-blue-500/20 hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300">
+                  <span>Hire Me</span>
+                  <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Creative Web Designer -->
+          <div class="swiper-slide relative bg-cover bg-center bg-no-repeat flex items-center justify-center" 
+               style="background-image: url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=2070');">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/60 to-slate-950/90 z-10"></div>
+            <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+              <h2 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6">
+                Creative Web <span class="bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">Designer</span>
+              </h2>
+              <p class="text-slate-300 text-base md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed font-light">
+                Crafting beautiful, accessible user interfaces and high-converting, intuitive digital experiences.
+              </p>
+              <div>
+                <button class="bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 text-slate-100 px-8 py-3.5 rounded-xl font-semibold shadow-xl hover:-translate-y-0.5 transition-all duration-300">
+                  View Portfolio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Next Level Solutions -->
+          <div class="swiper-slide relative bg-cover bg-center bg-no-repeat flex items-center justify-center" 
+               style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070');">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/60 to-slate-950/90 z-10"></div>
+            <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+              <h2 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6">
+                Next-Gen <span class="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">Web Solutions</span>
+              </h2>
+              <p class="text-slate-300 text-base md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed font-light">
+                Optimized deployment workflows, state management systems, and high-performance backend structures.
+              </p>
+              <div>
+                <button class="group inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-8 py-3.5 rounded-xl font-semibold shadow-lg shadow-purple-500/20 hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300">
+                  <span>Explore Services</span>
+                  <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Enhanced Navigation Arrows -->
+        <div class="swiper-button-next !text-slate-400 hover:!text-blue-400 !w-12 !h-12 bg-slate-900/40 backdrop-blur-sm rounded-full border border-slate-800/80 hidden md:flex transition"></div>
+        <div class="swiper-button-prev !text-slate-400 hover:!text-blue-400 !w-12 !h-12 bg-slate-900/40 backdrop-blur-sm rounded-full border border-slate-800/80 hidden md:flex transition"></div>
+        <div class="swiper-pagination !bottom-6"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="py-24 relative overflow-hidden bg-slate-950">
+      <div class="max-w-7xl mx-auto px-5 relative z-10">
+        <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <!-- Image Container with Dark Overlay Effects -->
+          <div class="relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
+            <div class="relative overflow-hidden rounded-2xl border border-slate-800">
+              <img src="https://i.ibb.co.com/nNVGDGKc/Untitled-1000-x-1200-px.png" class="w-full object-cover scale-100 group-hover:scale-105 transition duration-500" alt="About Me" />
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-4">
+              <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span> Biography
+            </div>
+            <h2 class="text-4xl font-extrabold text-white tracking-tight mb-6">About Me</h2>
+            <p class="text-slate-400 text-lg leading-relaxed mb-5 font-light">
+              I am a passionate Full Stack Developer focused on executing precise, responsive, and user-centric architecture with modern frontend and backend technologies.
+            </p>
+            <p class="text-slate-400 text-lg leading-relaxed mb-8 font-light">
+              My goal is to translate clean software patterns into highly efficient and engaging web capabilities for scalable online systems.
+            </p>
+            <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-8 py-3.5 rounded-xl shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 hover:-translate-y-0.5 transition duration-300">
+              Download CV
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="py-24 bg-slate-900/40 border-y border-slate-900 relative">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-extrabold text-white tracking-tight mb-4">Career Mission & Vision</h2>
+          <p class="text-slate-400 max-w-xl mx-auto font-light">My targeted pathways, engineering philosophies, and core strategic directions.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Mission -->
+          <div class="bg-slate-900/60 border border-slate-800/80 p-8 md:p-10 rounded-2xl hover:border-slate-700 transition duration-300 shadow-xl group">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xl mb-6 group-hover:bg-blue-500 group-hover:text-white transition duration-300">🎯</div>
+            <h3 class="text-2xl font-bold text-white mb-4">My Mission</h3>
+            <p class="text-slate-400 leading-relaxed font-light">
+              To construct secure, robust web applications using verified practices, providing clients with responsive tools optimized for modern cloud infrastructures.
+            </p>
+          </div>
+
+          <!-- Vision -->
+          <div class="bg-slate-900/60 border border-slate-800/80 p-8 md:p-10 rounded-2xl hover:border-slate-700 transition duration-300 shadow-xl group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 font-bold text-xl mb-6 group-hover:bg-indigo-500 group-hover:text-white transition duration-300">👁️</div>
+            <h3 class="text-2xl font-bold text-white mb-4">My Vision</h3>
+            <p class="text-slate-400 leading-relaxed font-light">
+              To drive innovations in distributed database structures and adaptive interface frameworks, helping digital teams achieve cross-platform consistency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="py-24 bg-slate-950">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-extrabold text-white tracking-tight mb-4">My Services</h2>
+          <p class="text-slate-400 max-w-xl mx-auto font-light">Production-grade standard solutions engineered for complex business requirements.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <!-- Service 1 -->
+          <div class="bg-slate-900/40 border border-slate-800/60 p-8 rounded-2xl shadow-xl hover:-translate-y-2 hover:border-blue-500/50 hover:bg-slate-900/80 transition-all duration-300 group">
+            <div class="text-4xl mb-6 p-3 bg-slate-900 rounded-xl inline-block group-hover:scale-110 transition duration-300">💻</div>
+            <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">
+              Assembling fully atomic structures using React, solid ecosystem APIs, and micro-frontend structures.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-slate-900/40 border border-slate-800/60 p-8 rounded-2xl shadow-xl hover:-translate-y-2 hover:border-cyan-500/50 hover:bg-slate-900/80 transition-all duration-300 group">
+            <div class="text-4xl mb-6 p-3 bg-slate-900 rounded-xl inline-block group-hover:scale-110 transition duration-300">🎨</div>
+            <h3 class="text-xl font-bold text-white mb-3">UI/UX Design</h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">
+              Structuring intuitive system interactive prototypes prioritizing high data legibility layouts.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-slate-900/40 border border-slate-800/60 p-8 rounded-2xl shadow-xl hover:-translate-y-2 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 group">
+            <div class="text-4xl mb-6 p-3 bg-slate-900 rounded-xl inline-block group-hover:scale-110 transition duration-300">📱</div>
+            <h3 class="text-xl font-bold text-white mb-3">Responsive Design</h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">
+              Perfect cross-device display optimizations using fluid layouts and container queries.
+            </p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-slate-900/40 border border-slate-800/60 p-8 rounded-2xl shadow-xl hover:-translate-y-2 hover:border-purple-500/50 hover:bg-slate-900/80 transition-all duration-300 group">
+            <div class="text-4xl mb-6 p-3 bg-slate-900 rounded-xl inline-block group-hover:scale-110 transition duration-300">🚀</div>
+            <h3 class="text-xl font-bold text-white mb-3">SEO Optimization</h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">
+              Maximizing organic discovery indices with semantic tags, lightning rendering speeds, and proper metadata.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT FEEDBACK -->
+    <section class="py-24 bg-slate-900/40 border-t border-slate-900">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-extrabold text-white tracking-tight mb-4">Client Feedback</h2>
+          <p class="text-slate-400 max-w-xl mx-auto font-light">Verified endorsements detailing code execution quality and active cross-team communications.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Feedback 1 -->
+          <div class="bg-slate-950 border border-slate-800/80 p-8 rounded-2xl flex flex-col justify-between shadow-xl">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+              <p class="text-slate-300 text-base leading-relaxed mb-6 font-light italic">
+                "Excellent systems architect with superb communicative clarity. Handled backend integrations seamlessly."
+              </p>
+            </div>
+            <div class="flex items-center gap-4 border-t border-slate-900 pt-5">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-12 h-12 rounded-full border border-slate-800" alt="John Smith" />
+              <div>
+                <h4 class="font-bold text-white text-base">John Smith</h4>
+                <p class="text-slate-500 text-xs">Product Manager</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feedback 2 -->
+          <div class="bg-slate-950 border border-slate-800/80 p-8 rounded-2xl flex flex-col justify-between shadow-xl">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+              <p class="text-slate-300 text-base leading-relaxed mb-6 font-light italic">
+                "Delivered the unified framework exactly context schedule with comprehensive documentation schemas."
+              </p>
+            </div>
+            <div class="flex items-center gap-4 border-t border-slate-900 pt-5">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-12 h-12 rounded-full border border-slate-800" alt="Sarah Johnson" />
+              <div>
+                <h4 class="font-bold text-white text-base">Sarah Johnson</h4>
+                <p class="text-slate-500 text-xs">Director of Operations</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feedback 3 -->
+          <div class="bg-slate-950 border border-slate-800/80 p-8 rounded-2xl flex flex-col justify-between shadow-xl">
+            <div>
+              <div class="flex items-center gap-1 text-amber-400 mb-4">★★★★★</div>
+              <p class="text-slate-300 text-base leading-relaxed mb-6 font-light italic">
+                "Highly professional engineering execution. Performance matrices improved significantly after optimization."
+              </p>
+            </div>
+            <div class="flex items-center gap-4 border-t border-slate-900 pt-5">
+              <img src="https://randomuser.me/api/portraits/men/75.jpg" class="w-12 h-12 rounded-full border border-slate-800" alt="Michael Lee" />
+              <div>
+                <h4 class="font-bold text-white text-base">Michael Lee</h4>
+                <p class="text-slate-500 text-xs">Technical Co-Founder</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-10 text-sm">
+      <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-500 text-center">
+        <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-slate-300 transition">Privacy Policy</a>
+          <a href="#" class="hover:text-slate-300 transition">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Your Custom Init Configurations Link -->
+    <script src="./src/js/script.js"></script>
+  </body>
+</html>

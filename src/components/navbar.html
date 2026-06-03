@@ -1,0 +1,38 @@
+<!-- Main Header text-slate-300 instead of pure white -->
+<header class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 shadow-xl text-slate-300">
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      
+      <!-- Logo: Changed gradient to Cyan & Emerald -->
+      <div class="flex-shrink-0">
+        <a href="#" class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent hover:opacity-90 transition font-bold italic">
+          Imran.dev
+        </a>
+      </div>
+
+      <!-- Links: Changed active text to cyan-400 and hover text to slate-100 -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="text-cyan-400 border-b-2 border-cyan-400 px-1 py-5 transition">Home</a>
+        <a href="about.html" class="text-slate-400 hover:text-slate-100 border-b-2 border-transparent hover:border-cyan-400 px-1 py-5 transition">About</a>
+        <a href="portfolio.html" class="text-slate-400 hover:text-slate-100 border-b-2 border-transparent hover:border-cyan-400 px-1 py-5 transition">Portfolio</a>
+        <a href="service.html" class="text-slate-400 hover:text-slate-100 border-b-2 border-transparent hover:border-cyan-400 px-1 py-5 transition">Services</a>
+        <a href="contact.html" class="text-slate-400 hover:text-slate-100 border-b-2 border-transparent hover:border-cyan-400 px-1 py-5 transition">Contact</a>
+      </nav>
+
+      <!-- Clock: Subtle cyan matching text -->
+      <div class="flex items-center gap-4">
+        <div id="clock" class="hidden sm:inline-flex items-center gap-2 bg-slate-800/60 border border-slate-700/50 px-3 py-1.5 rounded-full text-xs font-mono text-cyan-300/80 tracking-wider shadow-inner">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span>00:00:00 PM</span>
+        </div>
+        
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:text-cyan-400 hover:bg-slate-800 focus:outline-none transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
